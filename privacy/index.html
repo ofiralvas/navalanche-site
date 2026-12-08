@@ -38,7 +38,7 @@
 <header>
   <div class="brand">Navalanche</div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective 10 November 2026 · Applies to the Navalanche app for Android, iPhone and web</p>
+  <p class="meta">Effective 8 December 2026 · Applies to the Navalanche app for Android, iPhone and web</p>
 </header>
 
 <div class="summary">
@@ -46,7 +46,7 @@
   <ul>
     <li>You don't give us your name, email or phone number. Your account is an anonymous ID.</li>
     <li>We use your location to show you to <strong>your accepted friends</strong> on the mountain, including while the app is in the background. Turn on Ghost mode and your location is removed from our server.</li>
-    <li>We keep only your <strong>latest</strong> position on our server, not a history of where you've been.</li>
+    <li>We keep only your <strong>latest</strong> position on our server, not a history of where you've been. The one exception: when you report a hazard (like ice or a closed run), the spot where you reported it is shown to other riders for a few hours.</li>
     <li>We don't sell your data, we don't show ads, and we don't track you across other apps.</li>
     <li>You can delete your account and everything in it from the app, or by emailing us.</li>
   </ul>
@@ -78,8 +78,12 @@
 <h3>Notifications</h3>
 <p>If you allow notifications, we store a push token for your device. When someone messages you, the sender's name and a preview of the message (up to 140 characters, or "Voice message") is passed through Expo's push service and then Google or Apple to reach your phone.</p>
 
+<h3>Hazard reports and Mountain Points</h3>
+<p>When you report a hazard (accident, obstacle, closed run, ice, low visibility or another issue), we store the hazard type, the GPS position where you were when you reported it, the time, and an optional note you write. <strong>Every signed-in Navalanche rider at that resort can see the report on the map</strong>, with your first name as the reporter, while it is active: 2 to 8 hours depending on the type, a little longer if other riders confirm it, and never more than 12 hours. It disappears sooner if riders mark it as gone. Expired reports are deleted from our server 2 days after they expire.</p>
+<p>When you answer "Still there?" or "Gone" on someone else's report, we store your answer so it counts only once; only you can see your answers. Mountain Points are calculated on our server from your reports and answers; your points total is visible to other riders, and the list of how you earned them is visible only to you.</p>
+
 <h3>Motion sensors</h3>
-<p>The app reads the accelerometer while you ride to estimate the snow surface for your day recap. This stays on your phone.</p>
+<p>The app reads the accelerometer while you ride to estimate the snow surface for your day recap. If it detects a hard impact and you then stop moving, it shows an "Are you okay?" screen on your phone with a button to call 112. <strong>Nothing is sent to anyone automatically.</strong> The sensor data stays on your phone.</p>
 
 <h3>Crash reports and app usage</h3>
 <p>If the app crashes, a crash report (error details, phone model, operating system, app version, and your anonymous account ID) is sent to Sentry so we can fix it. We also record a few basic usage events, such as "app opened" or "ride started", with your anonymous account ID, using PostHog. Neither contains your location.</p>
@@ -118,11 +122,12 @@
   <li>Crash reports: 30 days, then deleted automatically (Sentry, EU).</li>
   <li>Usage events: 1 year, then deleted automatically (PostHog, EU).</li>
   <li>Reports about other riders: deleted after 12 months.</li>
+  <li>Hazard reports: shown for 2–12 hours, deleted 2 days after they expire. Your still-there/gone answers are deleted with the report. Your points and the list of how you earned them: until you delete your account.</li>
   <li>Backups: none. Deleted data is not kept anywhere else.</li>
 </ul>
 
 <h2>Deleting your account</h2>
-<p>In the app: <strong>Settings → Account → Delete my account</strong>. This permanently deletes your profile, photo, location, messages, voice messages, friends, groups you created, and push tokens. Full instructions, including how to ask by email if you no longer have the app: <a href="../delete-account/">navalanche account deletion</a>.</p>
+<p>In the app: <strong>Settings → Account → Delete my account</strong>. This permanently deletes your profile, photo, location, messages, voice messages, friends, groups you created, push tokens, your still-there/gone answers and your Mountain Points. Hazard reports you made that are still on the map stay until they expire, but are no longer linked to you. Full instructions, including how to ask by email if you no longer have the app: <a href="../delete-account/">navalanche account deletion</a>.</p>
 <p>Crash reports (kept 30 days) and usage events (kept 1 year) that were sent before you deleted your account: they are <strong>not</strong> deleted immediately. They stay only until those periods run out, under an anonymous ID that no longer exists and can't be linked back to you.</p>
 <p>Uninstalling the app does <em>not</em> delete your account. Please delete it in the app first.</p>
 
